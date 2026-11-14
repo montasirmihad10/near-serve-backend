@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+
+# Environment & secrets (never commit real keys)
+!.env.example
+*.pem
+*.p12
+*.key
+serviceAccount*.json
+*-firebase-adminsdk*.json
+
+# Firebase / GCP service account dumps
+/config/*.json
+/src/config/*.json
+
+# Logs
+/src/logger/logs/
+/logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build / deploy artifacts
+/dist/
+/build/
+.vercel/
+.tsbuildinfo
+*.tsbuildinfo
+
+# Uploads (runtime)
+/public/
+
+# Local one-off scripts with secrets risk
+scripts/
+
+# IDE / OS
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+Thumbs.db
+config.bat
